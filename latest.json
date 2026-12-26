@@ -1,13 +1,13 @@
 {
   "appName": "VisionX 试用版",
   "packageName": "cn.visionx.trial",
-  "versionCode": 5,
-  "versionName": "0.1.4",
-  "tag": "v0.1.4",
+  "versionCode": 6,
+  "versionName": "0.1.5",
+  "tag": "v0.1.5",
   "publishedAt": "2026-12-26",
-  "changelog": "新增「问题反馈」：在「我的 → 设置」里点发送就能告诉我哪里不对，只有你点了才会发。修复网盘续播可能从头开始、影院里切到 VR 没有画面等问题。",
-  "apkName": "VisionX-Trial-0.1.4-91e5a7d6.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-trial/releases/download/v0.1.4/VisionX-Trial-0.1.4-91e5a7d6.apk",
-  "sha256": "91e5a7d6e36bce051eb1ac09f2c014e9eda573c345c35aa82e64f483d8715f3c",
-  "sizeBytes": 21091465
+  "changelog": "巨幕影厅：把影片往上拖时，座椅不再挡住底栏和圆点，影片能抬得更高，半躺着看也方便。默认高度不变。",
+  "apkName": "VisionX-Trial-0.1.5-c8aafa64.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-trial/releases/download/v0.1.5/VisionX-Trial-0.1.5-c8aafa64.apk",
+  "sha256": "c8aafa6471037188b6a0f8d999dd819b7ae1640c6e59fcb6c084039752757b43",
+  "sizeBytes": 21095357
 }
