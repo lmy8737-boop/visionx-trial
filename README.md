@@ -2,7 +2,7 @@
 
 给 PICO Space Pro 用的个人作品：在大银幕、影厅和沉浸背景里看视频。只给几位朋友试用，**请不要转发这个页面和安装包**。
 
-**[下载 VisionX 0.1.5（21.1 MB）](https://github.com/lmy8737-boop/visionx-trial/releases/download/v0.1.5/VisionX-Trial-0.1.5-c8aafa64.apk)**
+**[下载 VisionX 0.1.6（21.2 MB）](https://github.com/lmy8737-boop/visionx-trial/releases/download/v0.1.6/VisionX-Trial-0.1.6-20d50955.apk)**
 
 ## 怎么装
 
@@ -19,10 +19,10 @@
 
 ## 这一版
 
-巨幕影厅：把影片往上拖时，座椅不再挡住底栏和圆点，影片能抬得更高，半躺着看也方便。默认高度不变。
+云盘改版：两个网盘合成一个入口，影片合在一面海报墙。新增下载页，可以把自己的链接交给家里的 NAS 下载并查看进度。
 
 ## 感谢
 
 感谢 [BiCoBiCo](https://github.com/toorux/BiCoBiCo) 的开发者，这个应用的不少交互思路来自它。沉浸背景来自 [Poly Haven](https://polyhaven.com)。用到的第三方代码见 [LICENSES.md](LICENSES.md)。
 
-安装包 SHA-256：`c8aafa6471037188b6a0f8d999dd819b7ae1640c6e59fcb6c084039752757b43`
+安装包 SHA-256：`20d50955010fdf3e8ae6f6edd8f73e9cf373b7ee12625629e9a37204802f8c4d`

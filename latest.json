@@ -1,13 +1,13 @@
 {
   "appName": "VisionX 试用版",
   "packageName": "cn.visionx.trial",
-  "versionCode": 6,
-  "versionName": "0.1.5",
-  "tag": "v0.1.5",
+  "versionCode": 7,
+  "versionName": "0.1.6",
+  "tag": "v0.1.6",
   "publishedAt": "2026-12-26",
-  "changelog": "巨幕影厅：把影片往上拖时，座椅不再挡住底栏和圆点，影片能抬得更高，半躺着看也方便。默认高度不变。",
-  "apkName": "VisionX-Trial-0.1.5-c8aafa64.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-trial/releases/download/v0.1.5/VisionX-Trial-0.1.5-c8aafa64.apk",
-  "sha256": "c8aafa6471037188b6a0f8d999dd819b7ae1640c6e59fcb6c084039752757b43",
-  "sizeBytes": 21095357
+  "changelog": "云盘改版：两个网盘合成一个入口，影片合在一面海报墙。新增下载页，可以把自己的链接交给家里的 NAS 下载并查看进度。",
+  "apkName": "VisionX-Trial-0.1.6-20d50955.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-trial/releases/download/v0.1.6/VisionX-Trial-0.1.6-20d50955.apk",
+  "sha256": "20d50955010fdf3e8ae6f6edd8f73e9cf373b7ee12625629e9a37204802f8c4d",
+  "sizeBytes": 21192371
 }
