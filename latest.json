@@ -1,13 +1,13 @@
 {
   "appName": "VisionX 试用版",
   "packageName": "cn.visionx.trial",
-  "versionCode": 7,
-  "versionName": "0.1.6",
-  "tag": "v0.1.6",
-  "publishedAt": "2026-12-26",
-  "changelog": "云盘改版：两个网盘合成一个入口，影片合在一面海报墙。新增下载页，可以把自己的链接交给家里的 NAS 下载并查看进度。",
-  "apkName": "VisionX-Trial-0.1.6-20d50955.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-trial/releases/download/v0.1.6/VisionX-Trial-0.1.6-20d50955.apk",
-  "sha256": "20d50955010fdf3e8ae6f6edd8f73e9cf373b7ee12625629e9a37204802f8c4d",
-  "sizeBytes": 21192371
+  "versionCode": 8,
+  "versionName": "0.1.7",
+  "tag": "v0.1.7",
+  "publishedAt": "2026-12-28",
+  "changelog": "海报墙支持 4、6、8 列切换，可按类型、年代、演员和画质筛选，详情页可直接收藏。新增 VR 分类和本周热门剧集，统一片库扫描管理，首次连接时自动检索常用影视文件夹。私人影库支持多来源，启用密码后离开即上锁。",
+  "apkName": "VisionX-Trial-0.1.7-99cbb406.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-trial/releases/download/v0.1.7/VisionX-Trial-0.1.7-99cbb406.apk",
+  "sha256": "99cbb4060efd3c5b786970f8e940a625a099f2b2207b90d5700ae03e898164a8",
+  "sizeBytes": 21296939
 }
